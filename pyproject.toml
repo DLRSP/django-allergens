@@ -171,7 +171,7 @@ package = "allergens"
 package_dir = "src"
 filename = "CHANGELOG.rst"
 directory = "news/"
-version = "0.1.6"
+version = "0.1.7"
 issue_format = "`#{issue} <https://github.com/DLRSP/django-allergens/issues/{issue}>`_"
 type = [
   { name = "Process",                   directory = "process", showcontent = true },
@@ -185,7 +185,7 @@ type = [
 
 # bump-my-version
 [tool.bumpversion]
-current_version = "0.1.6"
+current_version = "0.1.7"
 commit = true
 tag = true
 allow_dirty = true
